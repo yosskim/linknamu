@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    system-ui, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
 body {
-  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  /* 크림 → 연한 살구색 */
+  background: linear-gradient(170deg, #fffaf2 0%, #fff1e4 45%, #fde3d0 100%);
+  min-height: 100dvh;
+  word-break: keep-all;
 }
